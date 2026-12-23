@@ -1,0 +1,7250 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-23T19:44:04Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "node/1706245967",
+      "properties": {
+        "@id": "node/1706245967",
+        "amenity": "recycling"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8623594,
+          39.9041477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1706245972",
+      "properties": {
+        "@id": "node/1706245972",
+        "amenity": "recycling"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8618524,
+          39.9049419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2052296378",
+      "properties": {
+        "@id": "node/2052296378",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7469343,
+          39.8639352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2310480287",
+      "properties": {
+        "@id": "node/2310480287",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7499655,
+          39.8737695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2310480288",
+      "properties": {
+        "@id": "node/2310480288",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7447619,
+          39.8650328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2310480304",
+      "properties": {
+        "@id": "node/2310480304",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7484579,
+          39.8633778
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2656064986",
+      "properties": {
+        "@id": "node/2656064986",
+        "amenity": "recycling",
+        "recycling:cans": "no",
+        "recycling:clothes": "no",
+        "recycling:glass": "yes",
+        "recycling:paper": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8607106,
+          39.9021657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3895916507",
+      "properties": {
+        "@id": "node/3895916507",
+        "amenity": "recycling",
+        "name": "Kıyafet Bağış Kutusu",
+        "name:en": "Charity Clothes Box",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8264171,
+          39.97244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3895917129",
+      "properties": {
+        "@id": "node/3895917129",
+        "amenity": "recycling",
+        "name": "Charity clothes box",
+        "recycling_type": "centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8197983,
+          39.9826658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3895917483",
+      "properties": {
+        "@id": "node/3895917483",
+        "amenity": "recycling",
+        "name": "Charity clothes box",
+        "recycling_type": "centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8198349,
+          39.9826502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4049186754",
+      "properties": {
+        "@id": "node/4049186754",
+        "amenity": "recycling",
+        "recycling_type": "centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.811409,
+          39.9856811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4082968044",
+      "properties": {
+        "@id": "node/4082968044",
+        "amenity": "waste_basket",
+        "check_date": "2024-07-30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9003826,
+          40.0434249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9656788035",
+      "properties": {
+        "@id": "node/9656788035",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8370801,
+          39.956328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9759518464",
+      "properties": {
+        "@id": "node/9759518464",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8691802,
+          39.9636713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9815359911",
+      "properties": {
+        "@id": "node/9815359911",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6504675,
+          39.8585846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9815359912",
+      "properties": {
+        "@id": "node/9815359912",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6503789,
+          39.8586904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9815359913",
+      "properties": {
+        "@id": "node/9815359913",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6504681,
+          39.8587801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9815359914",
+      "properties": {
+        "@id": "node/9815359914",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6502116,
+          39.858613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9815359915",
+      "properties": {
+        "@id": "node/9815359915",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6501968,
+          39.858746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9816827456",
+      "properties": {
+        "@id": "node/9816827456",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6521166,
+          39.8601101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9884604578",
+      "properties": {
+        "@id": "node/9884604578",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8611845,
+          39.9181859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10126069172",
+      "properties": {
+        "@id": "node/10126069172",
+        "amenity": "recycling",
+        "name": "Sıfır Atık Merkezi",
+        "recycling_type": "centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8399064,
+          39.9410556
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11080190141",
+      "properties": {
+        "@id": "node/11080190141",
+        "access": "yes",
+        "amenity": "waste_disposal",
+        "operator": "Altındağ Belediyesi",
+        "waste": "mixed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9051369,
+          40.0067452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098318612",
+      "properties": {
+        "@id": "node/11098318612",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6516982,
+          39.8561073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098318613",
+      "properties": {
+        "@id": "node/11098318613",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6517159,
+          39.8561209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098318614",
+      "properties": {
+        "@id": "node/11098318614",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6517318,
+          39.8561331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098343903",
+      "properties": {
+        "@id": "node/11098343903",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6505184,
+          39.8560946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098343904",
+      "properties": {
+        "@id": "node/11098343904",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6505045,
+          39.8560958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098408805",
+      "properties": {
+        "@id": "node/11098408805",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6504899,
+          39.856097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098420431",
+      "properties": {
+        "@id": "node/11098420431",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6503207,
+          39.857132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11098420432",
+      "properties": {
+        "@id": "node/11098420432",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6503199,
+          39.8571218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11116628987",
+      "properties": {
+        "@id": "node/11116628987",
+        "amenity": "waste_disposal",
+        "operator": "Doğa Koleji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6548784,
+          39.8571869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11116628988",
+      "properties": {
+        "@id": "node/11116628988",
+        "amenity": "waste_disposal",
+        "operator": "Doğa Koleji"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6548687,
+          39.8571872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11227836677",
+      "properties": {
+        "@id": "node/11227836677",
+        "amenity": "waste_basket",
+        "colour": "#004000",
+        "material": "metal",
+        "waste": "mixed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7332089,
+          39.8643997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238020185",
+      "properties": {
+        "@id": "node/11238020185",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7361751,
+          39.8684154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238020192",
+      "properties": {
+        "@id": "node/11238020192",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7355303,
+          39.8683552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238020214",
+      "properties": {
+        "@id": "node/11238020214",
+        "amenity": "waste_basket",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7346437,
+          39.8682878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024156",
+      "properties": {
+        "@id": "node/11238024156",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.733326,
+          39.8679364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024171",
+      "properties": {
+        "@id": "node/11238024171",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8691068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024172",
+      "properties": {
+        "@id": "node/11238024172",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.869098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024173",
+      "properties": {
+        "@id": "node/11238024173",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8690891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024174",
+      "properties": {
+        "@id": "node/11238024174",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8690797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024175",
+      "properties": {
+        "@id": "node/11238024175",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8690677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024176",
+      "properties": {
+        "@id": "node/11238024176",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8690595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024177",
+      "properties": {
+        "@id": "node/11238024177",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8690514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024178",
+      "properties": {
+        "@id": "node/11238024178",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8690445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024179",
+      "properties": {
+        "@id": "node/11238024179",
+        "access": "unknown",
+        "amenity": "waste_disposal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7323402,
+          39.8690331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024202",
+      "properties": {
+        "@id": "node/11238024202",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7324993,
+          39.8666235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024203",
+      "properties": {
+        "@id": "node/11238024203",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7320251,
+          39.8664948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024206",
+      "properties": {
+        "@id": "node/11238024206",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7317677,
+          39.8663703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024228",
+      "properties": {
+        "@id": "node/11238024228",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7303446,
+          39.8658291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024229",
+      "properties": {
+        "@id": "node/11238024229",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7303429,
+          39.8659492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024240",
+      "properties": {
+        "@id": "node/11238024240",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7303599,
+          39.8667109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024247",
+      "properties": {
+        "@id": "node/11238024247",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.730702,
+          39.8665362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024357",
+      "properties": {
+        "@id": "node/11238024357",
+        "amenity": "waste_basket",
+        "colour": "#008000",
+        "material": "metal",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7321582,
+          39.8711234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024369",
+      "properties": {
+        "@id": "node/11238024369",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7313473,
+          39.8713858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024397",
+      "properties": {
+        "@id": "node/11238024397",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7327529,
+          39.8719422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024415",
+      "properties": {
+        "@id": "node/11238024415",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7327314,
+          39.8727554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11238024426",
+      "properties": {
+        "@id": "node/11238024426",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7307789,
+          39.8710965
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343593997",
+      "properties": {
+        "@id": "node/11343593997",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7925934,
+          39.9379936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343593998",
+      "properties": {
+        "@id": "node/11343593998",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7925486,
+          39.9381064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343593999",
+      "properties": {
+        "@id": "node/11343593999",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7925268,
+          39.9381613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343594000",
+      "properties": {
+        "@id": "node/11343594000",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7925069,
+          39.9382115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343594048",
+      "properties": {
+        "@id": "node/11343594048",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7940903,
+          39.9385729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343594050",
+      "properties": {
+        "@id": "node/11343594050",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7937362,
+          39.9382603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343594051",
+      "properties": {
+        "@id": "node/11343594051",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7936923,
+          39.9383692
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343594053",
+      "properties": {
+        "@id": "node/11343594053",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7936543,
+          39.9384632
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11343594057",
+      "properties": {
+        "@id": "node/11343594057",
+        "amenity": "waste_basket",
+        "colour": "#804000",
+        "material": "wood",
+        "operator": "ABB",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7948395,
+          39.9377603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12001173055",
+      "properties": {
+        "@id": "node/12001173055",
+        "access": "yes",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8071671,
+          39.9829889
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12001173059",
+      "properties": {
+        "@id": "node/12001173059",
+        "access": "yes",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8062987,
+          39.9832169
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12001173060",
+      "properties": {
+        "@id": "node/12001173060",
+        "access": "yes",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8063989,
+          39.9834664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12001229528",
+      "properties": {
+        "@id": "node/12001229528",
+        "access": "yes",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8066373,
+          39.984013
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12001229529",
+      "properties": {
+        "@id": "node/12001229529",
+        "access": "yes",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8065005,
+          39.9841468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12298409864",
+      "properties": {
+        "@id": "node/12298409864",
+        "amenity": "waste_disposal",
+        "operator": "Çankaya Belediyesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8326727,
+          39.8834408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12298543567",
+      "properties": {
+        "@id": "node/12298543567",
+        "amenity": "waste_disposal",
+        "operator": "Çankaya Belediyes",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8358949,
+          39.8806037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12298543568",
+      "properties": {
+        "@id": "node/12298543568",
+        "amenity": "waste_disposal",
+        "operator": "Çankaya Belediyesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8362465,
+          39.8809722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12298543572",
+      "properties": {
+        "@id": "node/12298543572",
+        "amenity": "waste_disposal",
+        "operator": "Çanakaya Belediyesi",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8357314,
+          39.8819888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12438836097",
+      "properties": {
+        "@id": "node/12438836097",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7228469,
+          39.8507756
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12438836098",
+      "properties": {
+        "@id": "node/12438836098",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.721564,
+          39.849841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12450217692",
+      "properties": {
+        "@id": "node/12450217692",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.83589,
+          39.88146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12550982275",
+      "properties": {
+        "@id": "node/12550982275",
+        "amenity": "waste_basket",
+        "indoor": "no",
+        "operator": "Çankaya Belediyesi",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.83378,
+          39.875446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12553964975",
+      "properties": {
+        "@id": "node/12553964975",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8347486,
+          39.8777894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12553964976",
+      "properties": {
+        "@id": "node/12553964976",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8347827,
+          39.8779069
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12642559468",
+      "properties": {
+        "@id": "node/12642559468",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8187392,
+          39.971971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12642559469",
+      "properties": {
+        "@id": "node/12642559469",
+        "addr:street": "Takdir Caddesi",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8187394,
+          39.9719657
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12642559470",
+      "properties": {
+        "@id": "node/12642559470",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8187397,
+          39.9717429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12642559471",
+      "properties": {
+        "@id": "node/12642559471",
+        "addr:street": "Takdir Caddesi",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8187396,
+          39.9717365
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12708528291",
+      "properties": {
+        "@id": "node/12708528291",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:shoes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6501627,
+          39.9723967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12708569767",
+      "properties": {
+        "@id": "node/12708569767",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6513987,
+          39.9719198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12708573049",
+      "properties": {
+        "@id": "node/12708573049",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6508259,
+          39.9716986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12708579691",
+      "properties": {
+        "@id": "node/12708579691",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6501518,
+          39.9723723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12708583475",
+      "properties": {
+        "@id": "node/12708583475",
+        "amenity": "recycling",
+        "operator": "Etimesgut Belediyesi",
+        "recycling:clothes": "yes",
+        "recycling:shoes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6531799,
+          39.9709944
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12708593275",
+      "properties": {
+        "@id": "node/12708593275",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6527681,
+          39.9707128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12708593699",
+      "properties": {
+        "@id": "node/12708593699",
+        "amenity": "recycling",
+        "operator": "Etimesgut Belediyesi",
+        "recycling:clothes": "yes",
+        "recycling:shoes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6521161,
+          39.9702618
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12784643272",
+      "properties": {
+        "@id": "node/12784643272",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7120136,
+          39.9662728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12784699718",
+      "properties": {
+        "@id": "node/12784699718",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7119229,
+          39.9662154
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787099561",
+      "properties": {
+        "@id": "node/12787099561",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7117505,
+          39.9658763
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787111795",
+      "properties": {
+        "@id": "node/12787111795",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7120747,
+          39.9663876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787112762",
+      "properties": {
+        "@id": "node/12787112762",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7121886,
+          39.9666156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787118613",
+      "properties": {
+        "@id": "node/12787118613",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7119239,
+          39.9660731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787118614",
+      "properties": {
+        "@id": "node/12787118614",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7122841,
+          39.9668147
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787141210",
+      "properties": {
+        "@id": "node/12787141210",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7122409,
+          39.9667246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787143118",
+      "properties": {
+        "@id": "node/12787143118",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7116465,
+          39.9656809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787144235",
+      "properties": {
+        "@id": "node/12787144235",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7114684,
+          39.9653297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787148258",
+      "properties": {
+        "@id": "node/12787148258",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.712132,
+          39.9665126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787158103",
+      "properties": {
+        "@id": "node/12787158103",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7123448,
+          39.966903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12787158104",
+      "properties": {
+        "@id": "node/12787158104",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7144913,
+          39.9675153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12793670316",
+      "properties": {
+        "@id": "node/12793670316",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8095528,
+          39.9223565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12827578282",
+      "properties": {
+        "@id": "node/12827578282",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8182495,
+          39.9631159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12827724216",
+      "properties": {
+        "@id": "node/12827724216",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8184068,
+          39.9615679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12851251872",
+      "properties": {
+        "@id": "node/12851251872",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8598764,
+          39.9090665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12851265572",
+      "properties": {
+        "@id": "node/12851265572",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8592489,
+          39.9108931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12851274989",
+      "properties": {
+        "@id": "node/12851274989",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8596128,
+          39.9105665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12851294866",
+      "properties": {
+        "@id": "node/12851294866",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8609128,
+          39.9080633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860479972",
+      "properties": {
+        "@id": "node/12860479972",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.783021,
+          39.9044513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860508790",
+      "properties": {
+        "@id": "node/12860508790",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7857074,
+          39.892204
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860520375",
+      "properties": {
+        "@id": "node/12860520375",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7837996,
+          39.8982687
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860520376",
+      "properties": {
+        "@id": "node/12860520376",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7839353,
+          39.897309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860535396",
+      "properties": {
+        "@id": "node/12860535396",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7845958,
+          39.894705
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860538078",
+      "properties": {
+        "@id": "node/12860538078",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7831999,
+          39.9017411
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860540166",
+      "properties": {
+        "@id": "node/12860540166",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7844171,
+          39.8955382
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860540167",
+      "properties": {
+        "@id": "node/12860540167",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7860336,
+          39.8917711
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860548681",
+      "properties": {
+        "@id": "node/12860548681",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7846637,
+          39.8944111
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860548683",
+      "properties": {
+        "@id": "node/12860548683",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7859271,
+          39.8919101
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860549259",
+      "properties": {
+        "@id": "node/12860549259",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7862645,
+          39.8914435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860550700",
+      "properties": {
+        "@id": "node/12860550700",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7847821,
+          39.8937646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860551284",
+      "properties": {
+        "@id": "node/12860551284",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.784224,
+          39.8964593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860552070",
+      "properties": {
+        "@id": "node/12860552070",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7862068,
+          39.8915226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860558821",
+      "properties": {
+        "@id": "node/12860558821",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7829853,
+          39.9030799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860560693",
+      "properties": {
+        "@id": "node/12860560693",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7829819,
+          39.9040444
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860561960",
+      "properties": {
+        "@id": "node/12860561960",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7855995,
+          39.8922735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860564412",
+      "properties": {
+        "@id": "node/12860564412",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7829914,
+          39.9042232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860566527",
+      "properties": {
+        "@id": "node/12860566527",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7834189,
+          39.900227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860567054",
+      "properties": {
+        "@id": "node/12860567054",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7848473,
+          39.8934613
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860570333",
+      "properties": {
+        "@id": "node/12860570333",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7835694,
+          39.8994466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860571412",
+      "properties": {
+        "@id": "node/12860571412",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7840346,
+          39.8967805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860571547",
+      "properties": {
+        "@id": "node/12860571547",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7844493,
+          39.8953912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860572408",
+      "properties": {
+        "@id": "node/12860572408",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7847088,
+          39.8941162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860572409",
+      "properties": {
+        "@id": "node/12860572409",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7858232,
+          39.8920502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860575179",
+      "properties": {
+        "@id": "node/12860575179",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7845032,
+          39.8951436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860575180",
+      "properties": {
+        "@id": "node/12860575180",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.784607,
+          39.8945986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860577045",
+      "properties": {
+        "@id": "node/12860577045",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7843098,
+          39.8960453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860580215",
+      "properties": {
+        "@id": "node/12860580215",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7851495,
+          39.8950837
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860582657",
+      "properties": {
+        "@id": "node/12860582657",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7858883,
+          39.8919549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860585705",
+      "properties": {
+        "@id": "node/12860585705",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7861178,
+          39.8916534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12860586614",
+      "properties": {
+        "@id": "node/12860586614",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7859705,
+          39.8918545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868072",
+      "properties": {
+        "@id": "node/12891868072",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7324811,
+          39.966777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868073",
+      "properties": {
+        "@id": "node/12891868073",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7313796,
+          39.9669997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868085",
+      "properties": {
+        "@id": "node/12891868085",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7290068,
+          39.9703313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868086",
+      "properties": {
+        "@id": "node/12891868086",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7274222,
+          39.9663926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868087",
+      "properties": {
+        "@id": "node/12891868087",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7284711,
+          39.9661448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868088",
+      "properties": {
+        "@id": "node/12891868088",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7285018,
+          39.9661425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868089",
+      "properties": {
+        "@id": "node/12891868089",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7291206,
+          39.9659971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868090",
+      "properties": {
+        "@id": "node/12891868090",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.729091,
+          39.9660031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868091",
+      "properties": {
+        "@id": "node/12891868091",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7297702,
+          39.9658602
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891868096",
+      "properties": {
+        "@id": "node/12891868096",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7339087,
+          39.9639037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891896201",
+      "properties": {
+        "@id": "node/12891896201",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7418614,
+          39.9857459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12891896203",
+      "properties": {
+        "@id": "node/12891896203",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7383381,
+          39.9804616
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12913174131",
+      "properties": {
+        "@id": "node/12913174131",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8302952,
+          39.8836425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12913174132",
+      "properties": {
+        "@id": "node/12913174132",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8304085,
+          39.8836683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12913174133",
+      "properties": {
+        "@id": "node/12913174133",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8305286,
+          39.8837263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12913251792",
+      "properties": {
+        "@id": "node/12913251792",
+        "amenity": "waste_disposal",
+        "operator": "Çankaya Belediyesi",
+        "waste": "trash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8308548,
+          39.8752156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12919398642",
+      "properties": {
+        "@id": "node/12919398642",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8182604,
+          39.9620615
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12919400814",
+      "properties": {
+        "@id": "node/12919400814",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8181564,
+          39.9624522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12953976218",
+      "properties": {
+        "@id": "node/12953976218",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:shoes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9032789,
+          40.0391937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12953980607",
+      "properties": {
+        "@id": "node/12953980607",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling:shoes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.9037857,
+          40.039744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13004155083",
+      "properties": {
+        "@id": "node/13004155083",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7816429,
+          39.9001976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13004161205",
+      "properties": {
+        "@id": "node/13004161205",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7823756,
+          39.9007492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13032273297",
+      "properties": {
+        "@id": "node/13032273297",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8318982,
+          39.8750034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13032288221",
+      "properties": {
+        "@id": "node/13032288221",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8326612,
+          39.87442
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13032300309",
+      "properties": {
+        "@id": "node/13032300309",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8334374,
+          39.8751329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13042817372",
+      "properties": {
+        "@id": "node/13042817372",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8359846,
+          39.8765773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13042818164",
+      "properties": {
+        "@id": "node/13042818164",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8356585,
+          39.876372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13046742269",
+      "properties": {
+        "@id": "node/13046742269",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.735857,
+          39.9640264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13046742270",
+      "properties": {
+        "@id": "node/13046742270",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.735697,
+          39.9638623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13048195801",
+      "properties": {
+        "@id": "node/13048195801",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8577455,
+          39.8966463
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13059006256",
+      "properties": {
+        "@id": "node/13059006256",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7353287,
+          39.9686118
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13059147420",
+      "properties": {
+        "@id": "node/13059147420",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7339649,
+          39.9534847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13071343075",
+      "properties": {
+        "@id": "node/13071343075",
+        "amenity": "recycling",
+        "recycling:batteries": "yes",
+        "recycling:beverage_cartons": "no",
+        "recycling:cans": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "no",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "no",
+        "recycling:scrap_metal": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7459598,
+          39.9705911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13071351787",
+      "properties": {
+        "@id": "node/13071351787",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7458742,
+          39.9702709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13071356878",
+      "properties": {
+        "@id": "node/13071356878",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7459246,
+          39.9686539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13082166969",
+      "properties": {
+        "@id": "node/13082166969",
+        "amenity": "waste_disposal",
+        "operator": "Çankaya Belediyesi",
+        "waste": "trash;mixed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.792019,
+          39.8420962
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13082166970",
+      "properties": {
+        "@id": "node/13082166970",
+        "amenity": "waste_basket",
+        "material": "metal",
+        "operator": "Çankaya Belediyesi",
+        "waste": "mixed"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7920149,
+          39.8420843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13082382821",
+      "properties": {
+        "@id": "node/13082382821",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7923842,
+          39.8420539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13089377391",
+      "properties": {
+        "@id": "node/13089377391",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6628962,
+          39.9566284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13089380411",
+      "properties": {
+        "@id": "node/13089380411",
+        "amenity": "recycling",
+        "recycling:beverage_cartons": "no",
+        "recycling:cooking_oil": "yes",
+        "recycling:plastic": "no",
+        "recycling:plastic_bottles": "yes",
+        "recycling:plastic_packaging": "no",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6629119,
+          39.9566521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13089444368",
+      "properties": {
+        "@id": "node/13089444368",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.664093,
+          39.970833
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13094573500",
+      "properties": {
+        "@id": "node/13094573500",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.864798,
+          39.9403502
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13110520345",
+      "properties": {
+        "@id": "node/13110520345",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8265517,
+          39.8271063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495633",
+      "properties": {
+        "@id": "node/13191495633",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8065456,
+          39.8839448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495634",
+      "properties": {
+        "@id": "node/13191495634",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8097849,
+          39.8835931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495635",
+      "properties": {
+        "@id": "node/13191495635",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8170971,
+          39.886458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495636",
+      "properties": {
+        "@id": "node/13191495636",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8178158,
+          39.8852633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495637",
+      "properties": {
+        "@id": "node/13191495637",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8187653,
+          39.8834809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495638",
+      "properties": {
+        "@id": "node/13191495638",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8190798,
+          39.8818992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495639",
+      "properties": {
+        "@id": "node/13191495639",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8189183,
+          39.882072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495640",
+      "properties": {
+        "@id": "node/13191495640",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8190277,
+          39.8831547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495641",
+      "properties": {
+        "@id": "node/13191495641",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8187488,
+          39.8812628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495642",
+      "properties": {
+        "@id": "node/13191495642",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.818273,
+          39.8806293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495643",
+      "properties": {
+        "@id": "node/13191495643",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8192222,
+          39.8803523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13191495644",
+      "properties": {
+        "@id": "node/13191495644",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8022609,
+          39.883249
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080053",
+      "properties": {
+        "@id": "node/13231080053",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7923414,
+          40.0057455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080057",
+      "properties": {
+        "@id": "node/13231080057",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7955601,
+          40.0086146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080060",
+      "properties": {
+        "@id": "node/13231080060",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7948251,
+          40.0090317
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080071",
+      "properties": {
+        "@id": "node/13231080071",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7936409,
+          40.0093388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080074",
+      "properties": {
+        "@id": "node/13231080074",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7948077,
+          40.0102869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080076",
+      "properties": {
+        "@id": "node/13231080076",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7957478,
+          40.0101595
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080077",
+      "properties": {
+        "@id": "node/13231080077",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7961864,
+          40.0096346
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080082",
+      "properties": {
+        "@id": "node/13231080082",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7970809,
+          40.0049155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080089",
+      "properties": {
+        "@id": "node/13231080089",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7957854,
+          40.0038112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080090",
+      "properties": {
+        "@id": "node/13231080090",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7948976,
+          40.0039992
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080093",
+      "properties": {
+        "@id": "node/13231080093",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7923052,
+          40.004858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080094",
+      "properties": {
+        "@id": "node/13231080094",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7905765,
+          40.0054425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080434",
+      "properties": {
+        "@id": "node/13231080434",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7848527,
+          40.0060886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080436",
+      "properties": {
+        "@id": "node/13231080436",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7863185,
+          40.0060753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080437",
+      "properties": {
+        "@id": "node/13231080437",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7878688,
+          40.0060578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080440",
+      "properties": {
+        "@id": "node/13231080440",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7895492,
+          40.0059438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080451",
+      "properties": {
+        "@id": "node/13231080451",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7898228,
+          40.005425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080456",
+      "properties": {
+        "@id": "node/13231080456",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7875228,
+          40.0053891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080457",
+      "properties": {
+        "@id": "node/13231080457",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7865385,
+          40.0053521
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080487",
+      "properties": {
+        "@id": "node/13231080487",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7845187,
+          40.0034742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080491",
+      "properties": {
+        "@id": "node/13231080491",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7847692,
+          40.0028273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080493",
+      "properties": {
+        "@id": "node/13231080493",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7840976,
+          40.0010457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080499",
+      "properties": {
+        "@id": "node/13231080499",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7840051,
+          40.0004344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080510",
+      "properties": {
+        "@id": "node/13231080510",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7832407,
+          39.9990834
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080514",
+      "properties": {
+        "@id": "node/13231080514",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7810131,
+          39.9997399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13231080516",
+      "properties": {
+        "@id": "node/13231080516",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7802594,
+          39.9997954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239916993",
+      "properties": {
+        "@id": "node/13239916993",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8000774,
+          39.8823835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239916994",
+      "properties": {
+        "@id": "node/13239916994",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.81628,
+          39.8878973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239916995",
+      "properties": {
+        "@id": "node/13239916995",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8163689,
+          39.8885291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239936004",
+      "properties": {
+        "@id": "node/13239936004",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8176248,
+          39.8836478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239936005",
+      "properties": {
+        "@id": "node/13239936005",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8175258,
+          39.8816999
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239936006",
+      "properties": {
+        "@id": "node/13239936006",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8185267,
+          39.8808522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239936007",
+      "properties": {
+        "@id": "node/13239936007",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.81962,
+          39.8803543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13239936008",
+      "properties": {
+        "@id": "node/13239936008",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8200761,
+          39.8820925
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13247774259",
+      "properties": {
+        "@id": "node/13247774259",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7421908,
+          39.9863507
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13247774260",
+      "properties": {
+        "@id": "node/13247774260",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7416758,
+          39.9869102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13250514177",
+      "properties": {
+        "@id": "node/13250514177",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8177627,
+          39.8850598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13250514178",
+      "properties": {
+        "@id": "node/13250514178",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8191932,
+          39.8798099
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13253476149",
+      "properties": {
+        "@id": "node/13253476149",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7358381,
+          39.9674678
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13253476156",
+      "properties": {
+        "@id": "node/13253476156",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7394718,
+          39.9735957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13290786279",
+      "properties": {
+        "@id": "node/13290786279",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8039665,
+          39.8846684
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13290786280",
+      "properties": {
+        "@id": "node/13290786280",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8178727,
+          39.8833425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13290786281",
+      "properties": {
+        "@id": "node/13290786281",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8171597,
+          39.8806652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13316497523",
+      "properties": {
+        "@id": "node/13316497523",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8179304,
+          39.8848535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13316497524",
+      "properties": {
+        "@id": "node/13316497524",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8180656,
+          39.8856104
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460683559",
+      "properties": {
+        "@id": "node/13460683559",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7292668,
+          39.9710823
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460683560",
+      "properties": {
+        "@id": "node/13460683560",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7314233,
+          39.9713597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460683561",
+      "properties": {
+        "@id": "node/13460683561",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7314319,
+          39.9713656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460683562",
+      "properties": {
+        "@id": "node/13460683562",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7314613,
+          39.9713805
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460683563",
+      "properties": {
+        "@id": "node/13460683563",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7314734,
+          39.9713873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460683564",
+      "properties": {
+        "@id": "node/13460683564",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7342988,
+          39.9725829
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13460683569",
+      "properties": {
+        "@id": "node/13460683569",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7347258,
+          39.9713904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471540993",
+      "properties": {
+        "@id": "node/13471540993",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7304901,
+          39.9671812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471540998",
+      "properties": {
+        "@id": "node/13471540998",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7268808,
+          39.9687855
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568919",
+      "properties": {
+        "@id": "node/13471568919",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7217399,
+          39.9707331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568944",
+      "properties": {
+        "@id": "node/13471568944",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7127186,
+          39.9698388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568987",
+      "properties": {
+        "@id": "node/13471568987",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7054195,
+          39.9708222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568989",
+      "properties": {
+        "@id": "node/13471568989",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7060998,
+          39.9717976
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568990",
+      "properties": {
+        "@id": "node/13471568990",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7063034,
+          39.971981
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568992",
+      "properties": {
+        "@id": "node/13471568992",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7100329,
+          39.9721107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568993",
+      "properties": {
+        "@id": "node/13471568993",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7103125,
+          39.9706878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568995",
+      "properties": {
+        "@id": "node/13471568995",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7084321,
+          39.9709964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471568996",
+      "properties": {
+        "@id": "node/13471568996",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7083412,
+          39.9704264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13471569022",
+      "properties": {
+        "@id": "node/13471569022",
+        "amenity": "recycling",
+        "recycling:batteries": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:metal": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7241787,
+          39.9694722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13543462153",
+      "properties": {
+        "@id": "node/13543462153",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7758135,
+          39.9710904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13543472512",
+      "properties": {
+        "@id": "node/13543472512",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7747847,
+          39.9743056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13543472521",
+      "properties": {
+        "@id": "node/13543472521",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7722574,
+          39.9744729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13543472522",
+      "properties": {
+        "@id": "node/13543472522",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7722892,
+          39.9744747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13570458149",
+      "properties": {
+        "@id": "node/13570458149",
+        "addr:city": "Ankara",
+        "addr:district": "Çankaya",
+        "addr:neighbourhood": "Alacaatlı Mahallesi",
+        "addr:postcode": "06810",
+        "addr:street": "2889/1. Cadde",
+        "amenity": "recycling",
+        "name": "Cankaya Belediyesi 1. Sinif Atik Getirme Merkezi",
+        "opening_hours": "24/7",
+        "recycling:batteries": "yes",
+        "recycling:cooking_oil": "yes",
+        "recycling:glass": "yes",
+        "recycling:glass_bottles": "yes",
+        "recycling:metal_packaging": "yes",
+        "recycling:paper": "yes",
+        "recycling:plastic": "yes",
+        "recycling_type": "centre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6823875,
+          39.8646472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13583022982",
+      "properties": {
+        "@id": "node/13583022982",
+        "amenity": "recycling",
+        "recycling:green_waste": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8093528,
+          39.8834998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721789",
+      "properties": {
+        "@id": "node/13599721789",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7771307,
+          39.9632589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721790",
+      "properties": {
+        "@id": "node/13599721790",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.777137,
+          39.9632893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721791",
+      "properties": {
+        "@id": "node/13599721791",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7771239,
+          39.9632264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721792",
+      "properties": {
+        "@id": "node/13599721792",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7771427,
+          39.9633168
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721793",
+      "properties": {
+        "@id": "node/13599721793",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7770957,
+          39.9637167
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721795",
+      "properties": {
+        "@id": "node/13599721795",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7769958,
+          39.9641902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721801",
+      "properties": {
+        "@id": "node/13599721801",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7768207,
+          39.9642308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721802",
+      "properties": {
+        "@id": "node/13599721802",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7768133,
+          39.9642455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721803",
+      "properties": {
+        "@id": "node/13599721803",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7768275,
+          39.9642173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721804",
+      "properties": {
+        "@id": "node/13599721804",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7768074,
+          39.9642574
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721811",
+      "properties": {
+        "@id": "node/13599721811",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7767227,
+          39.9646561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721812",
+      "properties": {
+        "@id": "node/13599721812",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.776643,
+          39.9646364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721824",
+      "properties": {
+        "@id": "node/13599721824",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7759196,
+          39.9656532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721825",
+      "properties": {
+        "@id": "node/13599721825",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7759363,
+          39.9656517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721826",
+      "properties": {
+        "@id": "node/13599721826",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7759612,
+          39.965646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721847",
+      "properties": {
+        "@id": "node/13599721847",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7756774,
+          39.9698707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721848",
+      "properties": {
+        "@id": "node/13599721848",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7756468,
+          39.9698908
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721849",
+      "properties": {
+        "@id": "node/13599721849",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7757118,
+          39.9698483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13599721850",
+      "properties": {
+        "@id": "node/13599721850",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7756217,
+          39.9699071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958050",
+      "properties": {
+        "@id": "node/13604958050",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7398711,
+          39.9626071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958051",
+      "properties": {
+        "@id": "node/13604958051",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7383837,
+          39.9628303
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958052",
+      "properties": {
+        "@id": "node/13604958052",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7383714,
+          39.9628136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958053",
+      "properties": {
+        "@id": "node/13604958053",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7376062,
+          39.9621209
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958054",
+      "properties": {
+        "@id": "node/13604958054",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7375955,
+          39.9620751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958055",
+      "properties": {
+        "@id": "node/13604958055",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7375841,
+          39.9620633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958057",
+      "properties": {
+        "@id": "node/13604958057",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.73969,
+          39.9601785
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958058",
+      "properties": {
+        "@id": "node/13604958058",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7398023,
+          39.9601621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958059",
+      "properties": {
+        "@id": "node/13604958059",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.740391,
+          39.9599771
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958060",
+      "properties": {
+        "@id": "node/13604958060",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7404165,
+          39.9599792
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958061",
+      "properties": {
+        "@id": "node/13604958061",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7414344,
+          39.9599607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958062",
+      "properties": {
+        "@id": "node/13604958062",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7425553,
+          39.96009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958063",
+      "properties": {
+        "@id": "node/13604958063",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7425866,
+          39.9600915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958064",
+      "properties": {
+        "@id": "node/13604958064",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.743515,
+          39.9600471
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958065",
+      "properties": {
+        "@id": "node/13604958065",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7441409,
+          39.9599948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604958096",
+      "properties": {
+        "@id": "node/13604958096",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7467648,
+          39.9598007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990057",
+      "properties": {
+        "@id": "node/13604990057",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7583436,
+          39.9566213
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990058",
+      "properties": {
+        "@id": "node/13604990058",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7585769,
+          39.9574326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990083",
+      "properties": {
+        "@id": "node/13604990083",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7582004,
+          39.9578091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990084",
+      "properties": {
+        "@id": "node/13604990084",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7581758,
+          39.9578142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990085",
+      "properties": {
+        "@id": "node/13604990085",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7581502,
+          39.9578214
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990086",
+      "properties": {
+        "@id": "node/13604990086",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7573895,
+          39.9579119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990102",
+      "properties": {
+        "@id": "node/13604990102",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7549876,
+          39.9587751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13604990153",
+      "properties": {
+        "@id": "node/13604990153",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7565589,
+          39.9582656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13624757818",
+      "properties": {
+        "@id": "node/13624757818",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8067873,
+          39.8830648
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13624806977",
+      "properties": {
+        "@id": "node/13624806977",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8167761,
+          39.8855078
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13660250207",
+      "properties": {
+        "@id": "node/13660250207",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7337832,
+          39.9650416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13660250210",
+      "properties": {
+        "@id": "node/13660250210",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7055629,
+          39.9704071
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13660250211",
+      "properties": {
+        "@id": "node/13660250211",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6981094,
+          39.9762065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13660250212",
+      "properties": {
+        "@id": "node/13660250212",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6980906,
+          39.9762347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13660250215",
+      "properties": {
+        "@id": "node/13660250215",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6964355,
+          39.9772056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13660250216",
+      "properties": {
+        "@id": "node/13660250216",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6964345,
+          39.977186
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13660250217",
+      "properties": {
+        "@id": "node/13660250217",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6970586,
+          39.9745765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394017",
+      "properties": {
+        "@id": "node/13687394017",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8172911,
+          39.8238312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394018",
+      "properties": {
+        "@id": "node/13687394018",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8223151,
+          39.8228583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394019",
+      "properties": {
+        "@id": "node/13687394019",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8273535,
+          39.822863
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394020",
+      "properties": {
+        "@id": "node/13687394020",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8278458,
+          39.8225539
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394022",
+      "properties": {
+        "@id": "node/13687394022",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8284484,
+          39.8221993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394023",
+      "properties": {
+        "@id": "node/13687394023",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8309138,
+          39.8219689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394028",
+      "properties": {
+        "@id": "node/13687394028",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8320069,
+          39.8224037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394029",
+      "properties": {
+        "@id": "node/13687394029",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8345578,
+          39.8245029
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394030",
+      "properties": {
+        "@id": "node/13687394030",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8348659,
+          39.8250438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13687394031",
+      "properties": {
+        "@id": "node/13687394031",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8349298,
+          39.825797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13697597832",
+      "properties": {
+        "@id": "node/13697597832",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6501119,
+          39.8557057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13697628403",
+      "properties": {
+        "@id": "node/13697628403",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6500103,
+          39.8555683
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13697628406",
+      "properties": {
+        "@id": "node/13697628406",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6504137,
+          39.8552046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13697628407",
+      "properties": {
+        "@id": "node/13697628407",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6504336,
+          39.8552051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13697628408",
+      "properties": {
+        "@id": "node/13697628408",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6504532,
+          39.8552058
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665367",
+      "properties": {
+        "@id": "node/13700665367",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.739351,
+          39.9787055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665368",
+      "properties": {
+        "@id": "node/13700665368",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7397815,
+          39.9779461
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665369",
+      "properties": {
+        "@id": "node/13700665369",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7406577,
+          39.9763801
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665370",
+      "properties": {
+        "@id": "node/13700665370",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7407625,
+          39.9757676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665371",
+      "properties": {
+        "@id": "node/13700665371",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7412049,
+          39.9753416
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665383",
+      "properties": {
+        "@id": "node/13700665383",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7398325,
+          39.9739655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665384",
+      "properties": {
+        "@id": "node/13700665384",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7398763,
+          39.9728723
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665385",
+      "properties": {
+        "@id": "node/13700665385",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7407146,
+          39.9713119
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13700665386",
+      "properties": {
+        "@id": "node/13700665386",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7412779,
+          39.9703483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13704424191",
+      "properties": {
+        "@id": "node/13704424191",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8168243,
+          39.8850486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13711138139",
+      "properties": {
+        "@id": "node/13711138139",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7410674,
+          39.9546594
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13711138140",
+      "properties": {
+        "@id": "node/13711138140",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7410513,
+          39.9546456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724520186",
+      "properties": {
+        "@id": "node/13724520186",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7755595,
+          39.96655
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724520187",
+      "properties": {
+        "@id": "node/13724520187",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7755287,
+          39.9665577
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724520189",
+      "properties": {
+        "@id": "node/13724520189",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7735063,
+          39.9666312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724520190",
+      "properties": {
+        "@id": "node/13724520190",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7734955,
+          39.9666369
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724520194",
+      "properties": {
+        "@id": "node/13724520194",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7732444,
+          39.9664235
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724520195",
+      "properties": {
+        "@id": "node/13724520195",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7732679,
+          39.9664247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724520200",
+      "properties": {
+        "@id": "node/13724520200",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7723838,
+          39.9663568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724546101",
+      "properties": {
+        "@id": "node/13724546101",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7723603,
+          39.9663555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724546102",
+      "properties": {
+        "@id": "node/13724546102",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7723389,
+          39.9663543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724546103",
+      "properties": {
+        "@id": "node/13724546103",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7723174,
+          39.9663532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13724546146",
+      "properties": {
+        "@id": "node/13724546146",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.772039,
+          39.9645725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805880418",
+      "properties": {
+        "@id": "node/13805880418",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7949592,
+          39.8885749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805883453",
+      "properties": {
+        "@id": "node/13805883453",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7915277,
+          39.8903307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805889370",
+      "properties": {
+        "@id": "node/13805889370",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7954244,
+          39.8896055
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805890585",
+      "properties": {
+        "@id": "node/13805890585",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7949995,
+          39.8882115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805890639",
+      "properties": {
+        "@id": "node/13805890639",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7925932,
+          39.8907926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805893430",
+      "properties": {
+        "@id": "node/13805893430",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.791327,
+          39.8901929
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805900106",
+      "properties": {
+        "@id": "node/13805900106",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7927122,
+          39.8909206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805906343",
+      "properties": {
+        "@id": "node/13805906343",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7904774,
+          39.8900307
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13805907175",
+      "properties": {
+        "@id": "node/13805907175",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7921581,
+          39.8905397
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13813463826",
+      "properties": {
+        "@id": "node/13813463826",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7831286,
+          39.9049391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13813485943",
+      "properties": {
+        "@id": "node/13813485943",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.783789,
+          39.906623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13813504973",
+      "properties": {
+        "@id": "node/13813504973",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7839285,
+          39.9069427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13869357175",
+      "properties": {
+        "@id": "node/13869357175",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8160392,
+          39.8896699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13869357176",
+      "properties": {
+        "@id": "node/13869357176",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8160338,
+          39.8903531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913103768",
+      "properties": {
+        "@id": "node/13913103768",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8011781,
+          39.8837033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913103769",
+      "properties": {
+        "@id": "node/13913103769",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8007764,
+          39.8843306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913103781",
+      "properties": {
+        "@id": "node/13913103781",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7999047,
+          39.8846847
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913191022",
+      "properties": {
+        "@id": "node/13913191022",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.79939,
+          39.8861025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913191023",
+      "properties": {
+        "@id": "node/13913191023",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7993046,
+          39.8870384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913191024",
+      "properties": {
+        "@id": "node/13913191024",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7996061,
+          39.8876955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913191025",
+      "properties": {
+        "@id": "node/13913191025",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8008385,
+          39.8877279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913191026",
+      "properties": {
+        "@id": "node/13913191026",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8002796,
+          39.888459
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913191050",
+      "properties": {
+        "@id": "node/13913191050",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8041783,
+          39.8939606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13913195824",
+      "properties": {
+        "@id": "node/13913195824",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8034571,
+          39.89626
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13914976819",
+      "properties": {
+        "@id": "node/13914976819",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8214563,
+          39.8843363
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13914976820",
+      "properties": {
+        "@id": "node/13914976820",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8213443,
+          39.8843845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13955551469",
+      "properties": {
+        "@id": "node/13955551469",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8223251,
+          39.8814115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13955911463",
+      "properties": {
+        "@id": "node/13955911463",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.695945,
+          39.9952259
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13980591959",
+      "properties": {
+        "@id": "node/13980591959",
+        "amenity": "recycling",
+        "recycling:green_waste": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8485406,
+          39.9989388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14069008757",
+      "properties": {
+        "@id": "node/14069008757",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8432525,
+          39.8890115
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14138459761",
+      "properties": {
+        "@id": "node/14138459761",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7347061,
+          39.9641217
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14138459790",
+      "properties": {
+        "@id": "node/14138459790",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7371699,
+          39.9789533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14138459791",
+      "properties": {
+        "@id": "node/14138459791",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7381051,
+          39.979009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14138459792",
+      "properties": {
+        "@id": "node/14138459792",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7381144,
+          39.9790107
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044614",
+      "properties": {
+        "@id": "node/14141044614",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8145139,
+          39.9425543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044652",
+      "properties": {
+        "@id": "node/14141044652",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.817513,
+          39.942867
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044653",
+      "properties": {
+        "@id": "node/14141044653",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8175235,
+          39.9428811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044666",
+      "properties": {
+        "@id": "node/14141044666",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8203039,
+          39.943578
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044675",
+      "properties": {
+        "@id": "node/14141044675",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8213012,
+          39.9438025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044679",
+      "properties": {
+        "@id": "node/14141044679",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8219986,
+          39.9439629
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044715",
+      "properties": {
+        "@id": "node/14141044715",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8229264,
+          39.9327562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044717",
+      "properties": {
+        "@id": "node/14141044717",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8233821,
+          39.9326547
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044722",
+      "properties": {
+        "@id": "node/14141044722",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8239857,
+          39.9327394
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044723",
+      "properties": {
+        "@id": "node/14141044723",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8239942,
+          39.9327391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14141044724",
+      "properties": {
+        "@id": "node/14141044724",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8240022,
+          39.9327393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14145593702",
+      "properties": {
+        "@id": "node/14145593702",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7442368,
+          39.9699431
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14145593703",
+      "properties": {
+        "@id": "node/14145593703",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7443177,
+          39.969966
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14145593704",
+      "properties": {
+        "@id": "node/14145593704",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7442611,
+          39.96995
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14145593705",
+      "properties": {
+        "@id": "node/14145593705",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7442919,
+          39.9699587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14213871579",
+      "properties": {
+        "@id": "node/14213871579",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6952992,
+          39.9717314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231615098",
+      "properties": {
+        "@id": "node/14231615098",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7342415,
+          39.9669128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231615099",
+      "properties": {
+        "@id": "node/14231615099",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7342225,
+          39.9669084
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231615100",
+      "properties": {
+        "@id": "node/14231615100",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7337633,
+          39.9670007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636401",
+      "properties": {
+        "@id": "node/14231636401",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7343781,
+          39.9671977
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636402",
+      "properties": {
+        "@id": "node/14231636402",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7344027,
+          39.9672093
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636403",
+      "properties": {
+        "@id": "node/14231636403",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7350501,
+          39.9674221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636409",
+      "properties": {
+        "@id": "node/14231636409",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7341093,
+          39.9698478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636410",
+      "properties": {
+        "@id": "node/14231636410",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7341388,
+          39.9698611
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636411",
+      "properties": {
+        "@id": "node/14231636411",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7336144,
+          39.9696895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636412",
+      "properties": {
+        "@id": "node/14231636412",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.733538,
+          39.9696587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636418",
+      "properties": {
+        "@id": "node/14231636418",
+        "amenity": "recycling",
+        "recycling:glass": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7319533,
+          39.9691288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636420",
+      "properties": {
+        "@id": "node/14231636420",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.731968,
+          39.9691019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636421",
+      "properties": {
+        "@id": "node/14231636421",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7319641,
+          39.9691088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636422",
+      "properties": {
+        "@id": "node/14231636422",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7319595,
+          39.969117
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636423",
+      "properties": {
+        "@id": "node/14231636423",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7301249,
+          39.9686956
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636424",
+      "properties": {
+        "@id": "node/14231636424",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7301068,
+          39.9686915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636425",
+      "properties": {
+        "@id": "node/14231636425",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7299083,
+          39.968561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14231636426",
+      "properties": {
+        "@id": "node/14231636426",
+        "amenity": "recycling",
+        "recycling:clothes": "yes",
+        "recycling_type": "container"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7299646,
+          39.968543
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14235018978",
+      "properties": {
+        "@id": "node/14235018978",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7559634,
+          39.962219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14235019177",
+      "properties": {
+        "@id": "node/14235019177",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7501541,
+          39.9596234
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14246191548",
+      "properties": {
+        "@id": "node/14246191548",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8535627,
+          39.919523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14246208087",
+      "properties": {
+        "@id": "node/14246208087",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8535036,
+          39.9196738
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14257901703",
+      "properties": {
+        "@id": "node/14257901703",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8562872,
+          39.9275485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14285291939",
+      "properties": {
+        "@id": "node/14285291939",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7435259,
+          39.978064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14290279639",
+      "properties": {
+        "@id": "node/14290279639",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7475096,
+          39.9645292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14290279640",
+      "properties": {
+        "@id": "node/14290279640",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.747509,
+          39.9645364
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14290279641",
+      "properties": {
+        "@id": "node/14290279641",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7475083,
+          39.9645452
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203752",
+      "properties": {
+        "@id": "node/14360203752",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7511422,
+          39.9905895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203753",
+      "properties": {
+        "@id": "node/14360203753",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7511517,
+          39.990583
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203754",
+      "properties": {
+        "@id": "node/14360203754",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7511645,
+          39.9905742
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203755",
+      "properties": {
+        "@id": "node/14360203755",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.751834,
+          39.9900783
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203756",
+      "properties": {
+        "@id": "node/14360203756",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7518447,
+          39.9900708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203757",
+      "properties": {
+        "@id": "node/14360203757",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7518541,
+          39.9900644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203797",
+      "properties": {
+        "@id": "node/14360203797",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7527241,
+          39.9895563
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360203798",
+      "properties": {
+        "@id": "node/14360203798",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7527267,
+          39.9895467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204340",
+      "properties": {
+        "@id": "node/14360204340",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7531993,
+          39.9891163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204341",
+      "properties": {
+        "@id": "node/14360204341",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7532058,
+          39.9891106
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204382",
+      "properties": {
+        "@id": "node/14360204382",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.755341,
+          39.9879499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204384",
+      "properties": {
+        "@id": "node/14360204384",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7566808,
+          39.9884045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204519",
+      "properties": {
+        "@id": "node/14360204519",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7517778,
+          39.9857665
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204533",
+      "properties": {
+        "@id": "node/14360204533",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7477654,
+          39.985241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204534",
+      "properties": {
+        "@id": "node/14360204534",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7477791,
+          39.9852485
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204588",
+      "properties": {
+        "@id": "node/14360204588",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7460536,
+          39.9842745
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204607",
+      "properties": {
+        "@id": "node/14360204607",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7439009,
+          39.9836997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204608",
+      "properties": {
+        "@id": "node/14360204608",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.743891,
+          39.9836961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204609",
+      "properties": {
+        "@id": "node/14360204609",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7438824,
+          39.983691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204612",
+      "properties": {
+        "@id": "node/14360204612",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7438042,
+          39.9834185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204615",
+      "properties": {
+        "@id": "node/14360204615",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7428464,
+          39.983324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204616",
+      "properties": {
+        "@id": "node/14360204616",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7426321,
+          39.9832441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204617",
+      "properties": {
+        "@id": "node/14360204617",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7424391,
+          39.9828862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204618",
+      "properties": {
+        "@id": "node/14360204618",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7421011,
+          39.9830334
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204665",
+      "properties": {
+        "@id": "node/14360204665",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7424249,
+          39.9828873
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14360204666",
+      "properties": {
+        "@id": "node/14360204666",
+        "amenity": "waste_disposal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.7424102,
+          39.9828888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14405547862",
+      "properties": {
+        "@id": "node/14405547862",
+        "amenity": "waste_basket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.8114037,
+          39.8008836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14437405934",
+      "properties": {
+        "@id": "node/14437405934",
+        "amenity": "waste_disposal",
+        "operator": "Etimesgut Belediyesi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6579833,
+          39.9423234
+        ]
+      }
+    }
+  ]
+}
