@@ -1,0 +1,1 @@
+# gmt352-smart-waste-ankara
